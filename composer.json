@@ -1,0 +1,41 @@
+{
+    "name": "quillphp/cache",
+    "description": "Unified PSR-16 cache abstraction for the Quill PHP framework",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "quill",
+        "php",
+        "cache",
+        "psr-16",
+        "redis",
+        "apcu",
+        "file"
+    ],
+    "homepage": "https://quillphp.com",
+    "authors": [
+        {
+            "name": "QuillPHP Team",
+            "email": "hello@quillphp.com"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "psr/simple-cache": "^3.0",
+        "quillphp/quill": "^0.0.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Quill\\Cache\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Quill\\": "../../quill/src/",
+            "Quill\\Cache\\Tests\\": "tests/"
+        }
+    }
+}
